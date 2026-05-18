@@ -1,0 +1,20 @@
+{
+  "nav": {
+    "home": "Home",
+    "new-issue": "New Issue"
+  },
+  "home": {
+    "title": "Home",
+    "subtitle": "We aspire to be the premier research-intensive biopharmaceutical company",
+    "issue-analytics": "Issue Analytics",
+    "next-service-order": "Next Service Order"
+  },
+  "footer": {
+    "developed-by": "Developed by U202X00000 - Nombre Apellido"
+  },
+  "page-not-found": {
+    "title": "Page Not Found",
+    "message": "The path {route} was not found.",
+    "go-home": "Go to Home"
+  }
+}

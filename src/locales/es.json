@@ -1,0 +1,20 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "new-issue": "Nuevo Incidente"
+  },
+  "home": {
+    "title": "Inicio",
+    "subtitle": "Aspiramos a ser la principal compañía biofarmacéutica con enfoque en investigación",
+    "issue-analytics": "Análisis de Incidentes",
+    "next-service-order": "Próxima Orden de Servicio"
+  },
+  "footer": {
+    "developed-by": "Desarrollado por U202X00000 - Nombre Apellido"
+  },
+  "page-not-found": {
+    "title": "Página no encontrada",
+    "message": "La ruta {route} no fue encontrada.",
+    "go-home": "Ir al Inicio"
+  }
+}
